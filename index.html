@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Bloom Studio — Цветочный бизнес</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    * {
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      margin: 0;
+      background: #fff;
+      color: #333;
+    }
+
+    header {
+      background: linear-gradient(135deg, #ff7eb3, #ffd1e8);
+      color: white;
+      padding: 80px 20px;
+      text-align: center;
+      animation: fadeIn 1.2s ease;
+    }
+
+    header h1 {
+      font-size: 42px;
+      margin-bottom: 10px;
+    }
+
+    header p {
+      font-size: 18px;
+      opacity: 0.9;
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 30px;
+      padding: 14px 30px;
+      background: white;
+      color: #ff4f9a;
+      text-decoration: none;
+      border-radius: 30px;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background: #ffe3f1;
+      transform: scale(1.05);
+    }
+
+    section {
+      padding: 60px 20px;
+      max-width: 1000px;
+      margin: auto;
+      animation: slideUp 1s ease;
+    }
+
+    .features {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: #fff5fa;
+      border-radius: 20px;
+      padding: 30px;
+      text-align: center;
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 10px 20px rgba(255, 126, 179, 0.3);
+    }
+
+    .card h3 {
+      color: #ff4f9a;
+      margin-bottom: 10px;
+    }
+
+    .contact {
+      background: #fff0f7;
+      border-radius: 20px;
+      padding: 40px;
+      text-align: center;
+    }
+
+    .contact input, .contact textarea {
+      width: 100%;
+      max-width: 400px;
+      padding: 12px;
+      margin: 10px 0;
+      border-radius: 10px;
+      border: 1px solid #ffd1e8;
+    }
+
+    .contact button {
+      background: #ff4f9a;
+      color: white;
+      border: none;
+      padding: 12px 30px;
+      border-radius: 25px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .contact button:hover {
+      background: #ff2f85;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      color: #aaa;
+      font-size: 14px;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    @keyframes slideUp {
+      from { transform: translateY(40px); opacity: 0; }
+      to { transform: translateY(0); opacity: 1; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Bloom Studio</h1>
+  <p>Свежие цветы с доставкой для особых моментов</p>
+  <a href="#contact" class="btn">Заказать букет</a>
+</header>
+
+<section>
+  <div class="features">
+    <div class="card">
+      <h3>Свежие цветы</h3>
+      <p>Работаем только с проверенными поставщиками</p>
+    </div>
+    <div class="card">
+      <h3>Быстрая доставка</h3>
+      <p>Привезём букет в день заказа</p>
+    </div>
+    <div class="card">
+      <h3>Индивидуальный подход</h3>
+      <p>Соберём композицию под ваш повод</p>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="contact">
+    <h2>Оставьте заявку</h2>
+    <p>Мы свяжемся с вами в ближайшее время</p>
+    <input type="text" placeholder="Ваше имя">
+    <input type="tel" placeholder="Телефон">
+    <textarea rows="4" placeholder="Комментарий"></textarea>
+    <br>
+    <button>Отправить</button>
+  </div>
+</section>
+
+<footer>
+  © 2026 Bloom Studio. Все права защищены.
+</footer>
+
+</body>
+</html>
