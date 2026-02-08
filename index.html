@@ -2,70 +2,83 @@
 <html lang="ru">
 <head>
   <meta charset="UTF-8">
-  <title>Bloom Studio — Цветочный бизнес</title>
+  <title>С пылу с жару — Шаурма</title>
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Favicon (потом добавишь) -->
+  <!-- <link rel="icon" href="favicon.ico"> -->
+
   <style>
     * {
       box-sizing: border-box;
-      font-family: Arial, sans-serif;
+      font-family: 'Arial', sans-serif;
     }
 
     body {
       margin: 0;
       background: #fff;
-      color: #333;
+      color: #222;
     }
 
+    /* ===== HERO ===== */
     header {
-      background: linear-gradient(135deg, #ff7eb3, #ffd1e8);
+      background: linear-gradient(135deg, #ff8c00, #ff4500);
       color: white;
-      padding: 80px 20px;
+      padding: 90px 20px;
       text-align: center;
       animation: fadeIn 1.2s ease;
     }
 
     header h1 {
-      font-size: 42px;
+      font-size: 48px;
       margin-bottom: 10px;
     }
 
     header p {
-      font-size: 18px;
-      opacity: 0.9;
+      font-size: 20px;
+      opacity: 0.95;
     }
 
     .btn {
       display: inline-block;
       margin-top: 30px;
-      padding: 14px 30px;
+      padding: 15px 35px;
       background: white;
-      color: #ff4f9a;
+      color: #ff4500;
       text-decoration: none;
-      border-radius: 30px;
+      border-radius: 40px;
       font-weight: bold;
       transition: 0.3s;
     }
 
     .btn:hover {
-      background: #ffe3f1;
-      transform: scale(1.05);
+      transform: scale(1.08);
+      background: #fff2e6;
     }
 
+    /* ===== SECTIONS ===== */
     section {
-      padding: 60px 20px;
-      max-width: 1000px;
+      padding: 70px 20px;
+      max-width: 1100px;
       margin: auto;
       animation: slideUp 1s ease;
     }
 
+    h2 {
+      text-align: center;
+      font-size: 32px;
+      margin-bottom: 40px;
+    }
+
+    /* ===== FEATURES ===== */
     .features {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-      gap: 20px;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 25px;
     }
 
     .card {
-      background: #fff5fa;
+      background: #fff7f0;
       border-radius: 20px;
       padding: 30px;
       text-align: center;
@@ -73,52 +86,83 @@
     }
 
     .card:hover {
-      transform: translateY(-5px);
-      box-shadow: 0 10px 20px rgba(255, 126, 179, 0.3);
+      transform: translateY(-8px);
+      box-shadow: 0 15px 30px rgba(255, 69, 0, 0.25);
     }
 
     .card h3 {
-      color: #ff4f9a;
-      margin-bottom: 10px;
+      color: #ff4500;
+      margin-bottom: 12px;
     }
 
+    /* ===== MENU ===== */
+    .menu {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 25px;
+    }
+
+    .menu-item {
+      border: 1px solid #ffe0cc;
+      border-radius: 18px;
+      padding: 25px;
+    }
+
+    .menu-item h3 {
+      margin: 0 0 10px;
+      color: #ff4500;
+    }
+
+    .price {
+      font-weight: bold;
+      font-size: 18px;
+      margin-top: 10px;
+    }
+
+    /* ===== CONTACT ===== */
     .contact {
-      background: #fff0f7;
-      border-radius: 20px;
-      padding: 40px;
+      background: #fff3e6;
+      border-radius: 25px;
+      padding: 45px;
       text-align: center;
     }
 
-    .contact input, .contact textarea {
+    .contact input,
+    .contact textarea {
       width: 100%;
-      max-width: 400px;
-      padding: 12px;
+      max-width: 420px;
+      padding: 14px;
       margin: 10px 0;
-      border-radius: 10px;
-      border: 1px solid #ffd1e8;
+      border-radius: 12px;
+      border: 1px solid #ffc299;
+      font-size: 15px;
     }
 
     .contact button {
-      background: #ff4f9a;
+      background: #ff4500;
       color: white;
       border: none;
-      padding: 12px 30px;
-      border-radius: 25px;
+      padding: 14px 35px;
+      border-radius: 30px;
+      font-size: 16px;
       cursor: pointer;
       transition: 0.3s;
     }
 
     .contact button:hover {
-      background: #ff2f85;
+      background: #e63e00;
     }
 
+    /* ===== FOOTER ===== */
     footer {
-      text-align: center;
-      padding: 20px;
+      background: #222;
       color: #aaa;
+      text-align: center;
+      padding: 25px;
       font-size: 14px;
     }
 
+    /* ===== ANIMATIONS ===== */
     @keyframes fadeIn {
       from { opacity: 0; }
       to { opacity: 1; }
@@ -130,45 +174,68 @@
     }
   </style>
 </head>
+
 <body>
 
 <header>
-  <h1>Bloom Studio</h1>
-  <p>Свежие цветы с доставкой для особых моментов</p>
-  <a href="#contact" class="btn">Заказать букет</a>
+  <h1>С пылу с жару</h1>
+  <p>Горячая шаурма, сочное мясо и свежие ингредиенты</p>
+  <a href="#order" class="btn">Заказать сейчас</a>
 </header>
 
 <section>
+  <h2>Почему выбирают нас</h2>
   <div class="features">
     <div class="card">
-      <h3>Свежие цветы</h3>
-      <p>Работаем только с проверенными поставщиками</p>
+      <h3>Всегда горячая</h3>
+      <p>Готовим при вас — никакого разогрева</p>
     </div>
     <div class="card">
-      <h3>Быстрая доставка</h3>
-      <p>Привезём букет в день заказа</p>
+      <h3>Сочное мясо</h3>
+      <p>Курица и говядина с фирменным маринадом</p>
     </div>
     <div class="card">
-      <h3>Индивидуальный подход</h3>
-      <p>Соберём композицию под ваш повод</p>
+      <h3>Честные порции</h3>
+      <p>Не экономим на начинке</p>
     </div>
   </div>
 </section>
 
-<section id="contact">
+<section>
+  <h2>Меню</h2>
+  <div class="menu">
+    <div class="menu-item">
+      <h3>Классическая шаурма</h3>
+      <p>Мясо, овощи, фирменный соус</p>
+      <div class="price">250 ₽</div>
+    </div>
+    <div class="menu-item">
+      <h3>Острая шаурма</h3>
+      <p>Для тех, кто любит по-жёстче 🔥</p>
+      <div class="price">270 ₽</div>
+    </div>
+    <div class="menu-item">
+      <h3>Шаурма XXL</h3>
+      <p>Максимум мяса, максимум удовольствия</p>
+      <div class="price">320 ₽</div>
+    </div>
+  </div>
+</section>
+
+<section id="order">
   <div class="contact">
-    <h2>Оставьте заявку</h2>
-    <p>Мы свяжемся с вами в ближайшее время</p>
+    <h2>Оформить заказ</h2>
+    <p>Оставьте заявку — мы перезвоним</p>
     <input type="text" placeholder="Ваше имя">
     <input type="tel" placeholder="Телефон">
-    <textarea rows="4" placeholder="Комментарий"></textarea>
+    <textarea rows="4" placeholder="Комментарий к заказу"></textarea>
     <br>
-    <button>Отправить</button>
+    <button>Отправить заказ</button>
   </div>
 </section>
 
 <footer>
-  © 2026 Bloom Studio. Все права защищены.
+  © 2026 «С пылу с жару». Вкусно. Быстро. Горячо.
 </footer>
 
 </body>
